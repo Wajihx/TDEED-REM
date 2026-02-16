@@ -184,3 +184,4 @@ Ce projet démontre l'application de l'apprentissage profond pour la compréhens
 
 **Date de dernière mise à jour** : Février 2026  
 **Statut** : ✅ Entraînement terminé et évalué
+# TDEED-REM
